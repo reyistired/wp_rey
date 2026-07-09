@@ -1,0 +1,186 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "title": "Blue",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "duotone": [
+        {
+          "colors": ["#0d0d0d", "#ffffff"],
+          "name": "Dark Gray and White",
+          "slug": "dark-gray-and-white"
+        },
+        {
+          "colors": ["#0d0d0d", "#4169e1"],
+          "name": "Dark Gray and Blue",
+          "slug": "dark-gray-and-blue"
+        },
+        {
+          "colors": ["#4169e1", "#ffffff"],
+          "name": "Blue and White",
+          "slug": "blue-and-white"
+        },
+        {
+          "colors": ["#4169e1", "#0d0d0d"],
+          "name": "Blue and Dark Gray",
+          "slug": "blue-and-dark-gray"
+        },
+        {
+          "colors": ["#0d0d0d", "#4169e1"],
+          "name": "Dark Gray and Light Blue",
+          "slug": "dark-gray-and-light-blue"
+        },
+        {
+          "colors": ["#4169e1", "#4169e1"],
+          "name": "Blue and Dark Blue",
+          "slug": "blue-and-dark-blue"
+        },
+        {
+          "colors": ["#0d0d0d", "#4169e1"],
+          "name": "Dark Gray and Medium Blue",
+          "slug": "dark-gray-and-medium-blue"
+        },
+        {
+          "colors": ["#4169e1", "#ffffff"],
+          "name": "Dark Blue and White",
+          "slug": "dark-blue-and-white"
+        },
+        {
+          "colors": ["#4169e1", "#4169e1"],
+          "name": "Blue and Light Blue",
+          "slug": "blue-and-light-blue"
+        },
+        {
+          "colors": ["#0d0d0d", "#4169e1"],
+          "name": "Dark Gray and Soft Blue",
+          "slug": "dark-gray-and-soft-blue"
+        }
+      ],
+      "gradients": [
+        {
+          "gradient": "linear-gradient(to bottom, #0d0d0d 0%, #4169e1 100%)",
+          "name": "Dark Gray to Blue Vertical",
+          "slug": "dark-gray-to-blue-vertical"
+        },
+        {
+          "gradient": "linear-gradient(to right, #4169e1 0%, #0d0d0d 100%)",
+          "name": "Blue to Dark Gray Horizontal",
+          "slug": "blue-to-dark-gray-horizontal"
+        },
+        {
+          "gradient": "linear-gradient(to bottom right, #0d0d0d 0%, #ffffff 100%)",
+          "name": "Dark Gray to White Diagonal",
+          "slug": "dark-gray-to-white-diagonal"
+        },
+        {
+          "gradient": "linear-gradient(to bottom, #ffffff 50%, #4169e1 50%)",
+          "name": "White to Blue Half",
+          "slug": "white-to-blue-half"
+        },
+        {
+          "gradient": "linear-gradient(to bottom, #4169e1 0%, #4169e1 100%)",
+          "name": "Blue to Dark Blue",
+          "slug": "blue-to-dark-blue"
+        },
+        {
+          "gradient": "linear-gradient(to bottom right, #0d0d0d 0%, #4169e1 100%)",
+          "name": "Dark Gray to Blue Diagonal",
+          "slug": "dark-gray-to-blue-diagonal"
+        },
+        {
+          "gradient": "linear-gradient(to top, #ffffff 0%, #0d0d0d 100%)",
+          "name": "White to Dark Gray Vertical",
+          "slug": "white-to-dark-gray-vertical"
+        },
+        {
+          "gradient": "linear-gradient(to bottom left, #0d0d0d 0%, #4169e1 100%)",
+          "name": "Dark Gray to Light Blue Diagonal",
+          "slug": "dark-gray-to-light-blue-diagonal"
+        },
+        {
+          "gradient": "linear-gradient(to top right, #4169e1 0%, #ffffff 100%)",
+          "name": "Blue to White Diagonal",
+          "slug": "blue-to-white-diagonal"
+        }
+      ],
+      "palette": [
+        {
+          "color": "#ffffff",
+          "name": "White",
+          "slug": "white"
+        },
+        {
+          "color": "#000000",
+          "name": "Black",
+          "slug": "black"
+        },
+        {
+          "color": "#f5f5f5",
+          "name": "Background",
+          "slug": "background"
+        },
+        {
+          "color": "#1a1a1a",
+          "name": "Foreground",
+          "slug": "foreground"
+        },
+        {
+          "color": "#0d0d0d",
+          "name": "Primary",
+          "slug": "primary"
+        },
+        {
+          "color": "#4169e1",
+          "name": "Secondary",
+          "slug": "secondary"
+        },
+        {
+          "color": "#333333",
+          "name": "Body Text",
+          "slug": "body-text"
+        },
+        {
+          "color": "#242424",
+          "name": "Heading",
+          "slug": "heading"
+        },
+        {
+          "color": "#dddddd",
+          "name": "Border",
+          "slug": "border"
+        },
+        {
+          "color": "#4169e1",
+          "name": "Light Blue",
+          "slug": "light-blue"
+        },
+        {
+          "color": "#4169e1",
+          "name": "Medium Blue",
+          "slug": "medium-blue"
+        },
+        {
+          "color": "#999999",
+          "name": "Muted Grey",
+          "slug": "muted-grey"
+        },
+        {
+          "color": "#262626",
+          "name": "Dark Grey",
+          "slug": "dark-grey"
+        },
+        {
+          "color": "#4169e1",
+          "name": "Dark Blue",
+          "slug": "dark-blue"
+        },
+        {
+          "color": "#4169e1",
+          "name": "Bright Blue",
+          "slug": "bright-blue"
+        }
+      ]
+    }
+  }
+}

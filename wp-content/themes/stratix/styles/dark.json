@@ -1,0 +1,186 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "title": "Dark",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "duotone": [
+        {
+          "colors": ["#0d0d0d", "#ffffff"],
+          "name": "Dark Gray and White",
+          "slug": "dark-gray-and-white"
+        },
+        {
+          "colors": ["#0d0d0d", "#e63946"],
+          "name": "Dark Gray and Red",
+          "slug": "dark-gray-and-red"
+        },
+        {
+          "colors": ["#e63946", "#ffffff"],
+          "name": "Red and White",
+          "slug": "red-and-white"
+        },
+        {
+          "colors": ["#e63946", "#0d0d0d"],
+          "name": "Red and Dark Gray",
+          "slug": "red-and-dark-gray"
+        },
+        {
+          "colors": ["#0d0d0d", "#ff4d4d"],
+          "name": "Dark Gray and Light Red",
+          "slug": "dark-gray-and-light-red"
+        },
+        {
+          "colors": ["#e63946", "#b91c1c"],
+          "name": "Red and Dark Red",
+          "slug": "red-and-dark-red"
+        },
+        {
+          "colors": ["#0d0d0d", "#dc2626"],
+          "name": "Dark Gray and Medium Red",
+          "slug": "dark-gray-and-medium-red"
+        },
+        {
+          "colors": ["#b91c1c", "#ffffff"],
+          "name": "Dark Red and White",
+          "slug": "dark-red-and-white"
+        },
+        {
+          "colors": ["#e63946", "#ff6b6b"],
+          "name": "Red and Light Red",
+          "slug": "red-and-light-red"
+        },
+        {
+          "colors": ["#0d0d0d", "#ff6b6b"],
+          "name": "Dark Gray and Soft Red",
+          "slug": "dark-gray-and-soft-red"
+        }
+      ],
+      "gradients": [
+        {
+          "gradient": "linear-gradient(to bottom, #0d0d0d 0%, #e63946 100%)",
+          "name": "Dark Gray to Red Vertical",
+          "slug": "dark-gray-to-red-vertical"
+        },
+        {
+          "gradient": "linear-gradient(to right, #e63946 0%, #0d0d0d 100%)",
+          "name": "Red to Dark Gray Horizontal",
+          "slug": "red-to-dark-gray-horizontal"
+        },
+        {
+          "gradient": "linear-gradient(to bottom right, #0d0d0d 0%, #ffffff 100%)",
+          "name": "Dark Gray to White Diagonal",
+          "slug": "dark-gray-to-white-diagonal"
+        },
+        {
+          "gradient": "linear-gradient(to bottom, #ffffff 50%, #e63946 50%)",
+          "name": "White to Red Half",
+          "slug": "white-to-red-half"
+        },
+        {
+          "gradient": "linear-gradient(to bottom, #e63946 0%, #b91c1c 100%)",
+          "name": "Red to Dark Red",
+          "slug": "red-to-dark-red"
+        },
+        {
+          "gradient": "linear-gradient(to bottom right, #0d0d0d 0%, #e63946 100%)",
+          "name": "Dark Gray to Red Diagonal",
+          "slug": "dark-gray-to-red-diagonal"
+        },
+        {
+          "gradient": "linear-gradient(to top, #ffffff 0%, #0d0d0d 100%)",
+          "name": "White to Dark Gray Vertical",
+          "slug": "white-to-dark-gray-vertical"
+        },
+        {
+          "gradient": "linear-gradient(to bottom left, #0d0d0d 0%, #ff6b6b 100%)",
+          "name": "Dark Gray to Light Red Diagonal",
+          "slug": "dark-gray-to-light-red-diagonal"
+        },
+        {
+          "gradient": "linear-gradient(to top right, #e63946 0%, #ffffff 100%)",
+          "name": "Red to White Diagonal",
+          "slug": "red-to-white-diagonal"
+        }
+      ],
+      "palette": [
+        {
+          "color": "#ffffff",
+          "name": "White",
+          "slug": "white"
+        },
+        {
+          "color": "#000000",
+          "name": "Black",
+          "slug": "black"
+        },
+        {
+          "color": "#1a1a1a",
+          "name": "Background",
+          "slug": "background"
+        },
+        {
+          "color": "#f5f5f5",
+          "name": "Foreground",
+          "slug": "foreground"
+        },
+        {
+          "color": "#0d0d0d",
+          "name": "Primary",
+          "slug": "primary"
+        },
+        {
+          "color": "#e63946",
+          "name": "Secondary",
+          "slug": "secondary"
+        },
+        {
+          "color": "#dddddd",
+          "name": "Body Text",
+          "slug": "body-text"
+        },
+        {
+          "color": "#eeeeee",
+          "name": "Heading",
+          "slug": "heading"
+        },
+        {
+          "color": "#2d2d2d",
+          "name": "Border",
+          "slug": "border"
+        },
+        {
+          "color": "#ff6b6b",
+          "name": "Light Red",
+          "slug": "light-red"
+        },
+        {
+          "color": "#dc2626",
+          "name": "Medium Red",
+          "slug": "medium-red"
+        },
+        {
+          "color": "#999999",
+          "name": "Muted Grey",
+          "slug": "muted-grey"
+        },
+        {
+          "color": "#262626",
+          "name": "Dark Grey",
+          "slug": "dark-grey"
+        },
+        {
+          "color": "#b91c1c",
+          "name": "Dark Red",
+          "slug": "dark-red"
+        },
+        {
+          "color": "#ff4d4d",
+          "name": "Bright Red",
+          "slug": "bright-red"
+        }
+      ]
+    }
+  }
+}

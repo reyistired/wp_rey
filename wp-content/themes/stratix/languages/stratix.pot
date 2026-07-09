@@ -1,0 +1,406 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Stratix 1.0.0\n"
+"POT-Creation-Date: 2025-05-15 01:35+0545\n"
+"PO-Revision-Date: 2020-07-21 14:18+0545\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.6\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_x;_ex;_n;_nx;_n_noop;transate_nooped_plural;esc_html__;esc_html_e;esc_html_x;esc_attr__;esc_attr_e;esc_attr_x;number_format_i18n;date_i18n\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: blocks/node_modules\n"
+
+#: functions.php:86
+msgid "Stratix"
+msgstr ""
+
+#: inc/wpopus.php:24
+msgid "Theme Documentation"
+msgstr ""
+
+#: inc/wpopus.php:28
+msgid "All Themes"
+msgstr ""
+
+#: inc/wpopus.php:60
+msgid ""
+"Transform your website with the power of wpOpus - The Ultimate Gutenberg "
+"Toolkit and Site Builder."
+msgstr ""
+
+#: inc/wpopus.php:61
+msgid ""
+"is supported by wpOpus plugin, making it easy to create stunning websites "
+"with advanced blocks, pre-built templates, demo imports and powerful "
+"features!"
+msgstr ""
+
+#: inc/wpopus.php:65 inc/wpopus.php:101
+msgid "Install and Activate"
+msgstr ""
+
+#: inc/wpopus.php:67 patterns/service.php:51 patterns/service.php:75
+#: patterns/service.php:99
+msgid "Learn More"
+msgstr ""
+
+#: inc/wpopus.php:102
+msgid "Installed and Activated"
+msgstr ""
+
+#: inc/wpopus.php:112
+msgid "You are not authorized to perform this action."
+msgstr ""
+
+#: inc/wpopus.php:117
+msgid "Nonce is missing."
+msgstr ""
+
+#: inc/wpopus.php:138
+msgid "wpOpus activated successfully!"
+msgstr ""
+
+#: inc/wpopus.php:162
+msgid "wpOpus installed and activated successfully!"
+msgstr ""
+
+#: patterns/404.php:12
+msgid "404"
+msgstr ""
+
+#: patterns/404.php:16
+msgid "Oops! That page can't be found."
+msgstr ""
+
+#: patterns/404.php:20
+msgid ""
+"It looks like nothing was found at this location. Maybe try a search."
+msgstr ""
+
+#: patterns/banner.php:13
+msgid "The journey to success"
+msgstr ""
+
+#: patterns/banner.php:17
+msgid "Build Something Creative"
+msgstr ""
+
+#: patterns/banner.php:21
+msgid ""
+"We are ready to provide you with any financial, legal and auditing help"
+msgstr ""
+
+#: patterns/banner.php:21
+msgid ""
+"as well as prepare a business plan, marketing or anti-crisis strategy"
+msgstr ""
+
+#: patterns/banner.php:21
+msgid "and help with its implementation to your business."
+msgstr ""
+
+#: patterns/banner.php:26
+msgid "Let's Work Together"
+msgstr ""
+
+#: patterns/banner.php:30
+msgid "Explore What We Do"
+msgstr ""
+
+#: patterns/call-to-action.php:12
+msgid "Ready to take the next step"
+msgstr ""
+
+#: patterns/call-to-action.php:16
+msgid "Interested? Let's connect and talk about your business goals."
+msgstr ""
+
+#: patterns/call-to-action.php:22
+msgid "Contact us now"
+msgstr ""
+
+#: patterns/counter.php:13
+msgid "Company in statistics"
+msgstr ""
+
+#: patterns/counter.php:17
+msgid "We are the best agency to improve your company"
+msgstr ""
+
+#: patterns/counter.php:21 patterns/latest-news.php:24
+#: patterns/portfolio.php:23 patterns/service.php:23
+msgid "We strive for continuous development, increasing sales conversion."
+msgstr ""
+
+#: patterns/counter.php:33
+msgid "Completed projects"
+msgstr ""
+
+#: patterns/counter.php:45
+msgid "Years of experience"
+msgstr ""
+
+#: patterns/counter.php:57
+msgid "Happy Clients"
+msgstr ""
+
+#: patterns/counter.php:69
+msgid "Employees"
+msgstr ""
+
+#: patterns/footer.php:15
+msgid "About us"
+msgstr ""
+
+#: patterns/footer.php:19
+msgid "Services"
+msgstr ""
+
+#: patterns/footer.php:23
+msgid "Projects"
+msgstr ""
+
+#: patterns/footer.php:27
+msgid "Contact us"
+msgstr ""
+
+#: patterns/footer.php:35
+msgid "Find us"
+msgstr ""
+
+#: patterns/footer.php:39 patterns/footer.php:43
+msgid "New York"
+msgstr ""
+
+#: patterns/footer.php:39
+msgid "1001 Parker Rd. Allentown, New Mexico, 31134"
+msgstr ""
+
+#: patterns/footer.php:43
+msgid "2972 Westchester Rd. Santa Ana, Illinois 85486"
+msgstr ""
+
+#: patterns/footer.php:51
+msgid "Get in Touch"
+msgstr ""
+
+#: patterns/footer.php:55
+msgid "General:"
+msgstr ""
+
+#: patterns/footer.php:55 patterns/footer.php:59
+msgid "+1(505) 555-0125"
+msgstr ""
+
+#: patterns/footer.php:55
+msgid "support@example.com"
+msgstr ""
+
+#: patterns/footer.php:59
+msgid "New business:"
+msgstr ""
+
+#: patterns/footer.php:59
+msgid "sales@example.com"
+msgstr ""
+
+#: patterns/footer.php:68
+#, php-format
+msgid "Copyright &copy; %1$s %2$s"
+msgstr ""
+
+#: patterns/footer.php:68
+msgid "Y"
+msgstr ""
+
+#: patterns/footer.php:68
+msgid "By"
+msgstr ""
+
+#: patterns/footer.php:68
+msgid "wpOpus Dev"
+msgstr ""
+
+#: patterns/introduction.php:13
+msgid "Our prominent support"
+msgstr ""
+
+#: patterns/introduction.php:17
+msgid ""
+"We are the top agency dedicated to maximizing and enhancing the value"
+msgstr ""
+
+#: patterns/introduction.php:46
+msgid ""
+"Small or big, your business will love our financial help and business "
+"consultations!"
+msgstr ""
+
+#: patterns/introduction.php:50
+msgid ""
+"We are happy when our clients are too. Actually, this is quite simple to "
+"achieve – because each time we help them in sorting out different "
+"accounting intricacies or save the day before filing the taxes, they are "
+"happy indeed!"
+msgstr ""
+
+#: patterns/introduction.php:56
+msgid "More About Us"
+msgstr ""
+
+#: patterns/latest-news.php:14
+msgid "Latest news and blogs"
+msgstr ""
+
+#: patterns/latest-news.php:18
+msgid "Stay updated with our newest blog posts and exciting news"
+msgstr ""
+
+#: patterns/latest-news.php:28
+msgid "View All Blogs"
+msgstr ""
+
+#: patterns/our-story.php:14
+msgid "Our business consultation"
+msgstr ""
+
+#: patterns/our-story.php:18
+msgid "We will help manage your business excel"
+msgstr ""
+
+#: patterns/our-story.php:23
+msgid "Read Our Story"
+msgstr ""
+
+#: patterns/our-story.php:32
+msgid ""
+"We are one of the leading companies providing business services for "
+"small, medium-sized businesses and large corporations. A lot of clients "
+"have already turned to us for help and use our services."
+msgstr ""
+
+#: patterns/our-story.php:39
+msgid "We are happy when our clients are too."
+msgstr ""
+
+#: patterns/our-story.php:47
+msgid "Satisfied clients"
+msgstr ""
+
+#: patterns/our-story.php:59
+msgid ""
+"We are happy when our clients are too. Actually, this is quite simple to "
+"achieve"
+msgstr ""
+
+#: patterns/portfolio.php:13
+msgid "Our case studies"
+msgstr ""
+
+#: patterns/portfolio.php:17
+msgid "Discover the Creative Power Behind Our Most Recent Project Release"
+msgstr ""
+
+#: patterns/portfolio.php:27
+msgid "View All Portfolio"
+msgstr ""
+
+#: patterns/portfolio.php:41 patterns/portfolio.php:65
+#: patterns/portfolio.php:91 patterns/portfolio.php:115
+msgid "UI/UX"
+msgstr ""
+
+#: patterns/portfolio.php:45 patterns/portfolio.php:69
+#: patterns/portfolio.php:95 patterns/portfolio.php:119
+msgid "Branding"
+msgstr ""
+
+#: patterns/portfolio.php:50 patterns/portfolio.php:74
+#: patterns/portfolio.php:100 patterns/portfolio.php:124
+msgid "Luxury Modern Design"
+msgstr ""
+
+#: patterns/product-sidebar.php:12
+msgid "Active Filters"
+msgstr ""
+
+#: patterns/product-sidebar.php:25
+msgid "Filter by Price"
+msgstr ""
+
+#: patterns/product-sidebar.php:37
+msgid "Filter by Stock Status"
+msgstr ""
+
+#: patterns/product-sidebar.php:49
+msgid "Filter by Attribute"
+msgstr ""
+
+#: patterns/product-sidebar.php:61
+msgid "Filter by Rating"
+msgstr ""
+
+#: patterns/product-sidebar.php:72
+msgid "Product Categories"
+msgstr ""
+
+#: patterns/service.php:13
+msgid "Our services"
+msgstr ""
+
+#: patterns/service.php:17
+msgid "Everything you need to grow is your aspiration and brand"
+msgstr ""
+
+#: patterns/service.php:27
+msgid "View All Services"
+msgstr ""
+
+#: patterns/service.php:38
+msgid "Business Consultation"
+msgstr ""
+
+#: patterns/service.php:46 patterns/service.php:70 patterns/service.php:94
+msgid ""
+"We are happy when our clients are too. Actually, this is quite simple to "
+"achieve."
+msgstr ""
+
+#: patterns/service.php:62
+msgid "Marketing Research"
+msgstr ""
+
+#: patterns/service.php:86
+msgid "Social Branding"
+msgstr ""
+
+#: patterns/testimonial.php:14
+msgid "Real stories and genuine feedback"
+msgstr ""
+
+#: patterns/testimonial.php:18
+msgid "What our clients truly think about working with us."
+msgstr ""
+
+#: patterns/testimonial.php:32
+msgid "Lucas Bennett"
+msgstr ""
+
+#: patterns/testimonial.php:36
+msgid "Co-founder, CEO"
+msgstr ""
+
+#: patterns/testimonial.php:42
+msgid ""
+"Exceptional service and seamless experience! The team's expertise and "
+"support have transformed our business, delivering impressive results. "
+"Highly recommend them for anyone seeking quality and reliability!"
+msgstr ""
